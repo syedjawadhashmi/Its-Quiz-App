@@ -4,8 +4,8 @@
   "description": "An app with React, Redux, and Firebase",
   "main": "index.js",
   "scripts": {
-    "build": "webpack --progress --optimize-minimize",
-    "start": "webpack-dev-server --progress --inline --profile --colors --display-error-details --history-api-fallback true --open"
+    "build": "node init && webpack --progress --optimize-minimize",
+    "start": "node init && webpack-dev-server --progress --inline --profile --colors --display-error-details --history-api-fallback true --open"
   },
   "repository": {
     "type": "git",
